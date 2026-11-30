@@ -59,7 +59,9 @@ Draw a 6 circle with radius 6mm reference point is center point of the circle
 
 
 10.	Place the base view of the bracket on the sheet
-Output:
+
+##OUTPUT
+<img width="1072" height="771" alt="Screenshot 2026-11-30 190348" src="https://github.com/user-attachments/assets/a6bebf12-bb71-4294-a558-c37ff11b44eb" />
 
 
  <img width="768" height="600" alt="image" src="https://github.com/user-attachments/assets/f54edf00-a9f7-48cc-a9b0-0c7ee63b8b3c" />
